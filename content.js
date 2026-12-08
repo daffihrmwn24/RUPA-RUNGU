@@ -2,6 +2,17 @@
 window.RR_CONTENT={
 categories:["Fotografi","Film & Video","Riset Media","Brand & Commercial","Dokumenter","BTS"],
 projects:[
+{
+  "id": "parte-aerith-dia-space",
+  "title": "PARTE — Aerith Collection Launch",
+  "category": "Brand & Commercial",
+  "year": "2026",
+  "published": true,
+  "description": "Dokumentasi fotografi peluncuran koleksi Aerith dari PARTE di DIA Space, Kuala Lumpur, Malaysia.",
+  "context": "Client: PARTE · Venue: DIA Space · Kuala Lumpur, Malaysia · Fashion collection launch.",
+  "outcome": "Arsip Day 1 terdiri dari 45 foto. Galeri akan tersedia setelah akses publik baca-saja dapat diverifikasi.",
+  "media": []
+},
   {
     "id": "parte-kuala-lumpur-2026",
     "title": "PARTE — Kuala Lumpur",
